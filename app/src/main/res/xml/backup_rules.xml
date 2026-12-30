@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 и ниже: не тащим в автобэкап модель речи (45 МБ), обложки и ключ нейросети. -->
+<full-backup-content>
+    <exclude domain="file" path="vosk-model-small-ru-0.22" />
+    <exclude domain="file" path="covers" />
+    <exclude domain="sharedpref" path="agent.xml" />
+    <exclude domain="sharedpref" path="cloud_mute.xml" />
+    <exclude domain="sharedpref" path="backup.xml" />
+</full-backup-content>
